@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f2f4f8;
+    color: #2c3e50;
+}
+
+/* ================= LANDING SECTION ================= */
+
+.landing {
+    height: 100vh;
+    background: radial-gradient(circle at center, #1b2a38 0%, #0f2027 60%, #000 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.landing-content {
+    animation: fadeIn 2s ease;
+}
+
+.landing-logo {
+    width: 260px;
+    margin-bottom: 30px;
+    filter: drop-shadow(0 10px 40px rgba(0,0,0,0.8));
+    transition: transform 0.4s ease;
+}
+
+.landing-logo:hover {
+    transform: scale(1.08);
+}
+
+.landing h1 {
+    font-size: 48px;
+    font-weight: 600;
+}
+
+.landing p {
+    margin-top: 15px;
+    font-size: 18px;
+    color: #cfd8dc;
+}
+
+.enter-text {
+    margin-top: 40px;
+    font-size: 14px;
+    letter-spacing: 2px;
+    opacity: 0.7;
+    animation: blink 1.5s infinite;
+}
+
+@keyframes blink {
+    0%, 100% { opacity: 0.4; }
+    50% { opacity: 1; }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ================= FORM SECTION ================= */
+
+.form-section {
+    padding: 80px 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    padding: 50px;
+    border-radius: 14px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.12);
+}
+
+.warning-note {
+    background: #fff5f5;
+    border-left: 6px solid #e74c3c;
+    padding: 16px;
+    border-radius: 8px;
+    color: #c0392b;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+.section-title {
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 18px;
+    margin-bottom: 6px;
+    color: #555;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 14px;
+    border-radius: 8px;
+    border: 1px solid #dcdcdc;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+input:focus, textarea:focus {
+    border-color: #1b2a38;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(27,42,56,0.15);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 90px;
+}
+
+button {
+    width: 100%;
+    padding: 16px;
+    margin-top: 30px;
+    background: linear-gradient(to right, #1b2a38, #2c5364);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+}
